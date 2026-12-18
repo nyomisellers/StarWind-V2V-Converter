@@ -1,0 +1,22 @@
+# Security Policy
+
+## Supported Versions
+
+| Version | Supported          |
+| ------- | ------------------ |
+| 9.848.x   | :white_check_mark: |
+| < 9.848   | :x:                |
+
+## Security Architecture & Enterprise Compliance
+
+* **100% Local & Air-Gapped Ready:** This toolkit performs zero outbound network connections and collects no telemetry or usage statistics.
+* **Full Source Transparency:** All disk conversion orchestration and pre-migration validation scripts are published in plain text (`.ps1` / `.sh`) for internal security auditing.
+* **Data Safety:** Scripts operate exclusively on user-specified virtual disk paths (`VMDK`, `VHDX`, `QCOW2`, `IMG`) and perform read-only pre-flight checks prior to invoking conversion tasks.
+* **Checksums:** Release `.msi` packages include SHA256 hashes to ensure binary integrity.
+
+## Reporting a Vulnerability
+
+If you identify a security flaw or unsafe file-handling behavior:
+1. Use **Private Vulnerability Reporting** in the **Security** tab of this repository rather than opening a public issue.
+2. Include environment details (OS version, StarWind V2V version) and steps to reproduce.
+3. We will review and respond within 48 hours.
